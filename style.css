@@ -1,0 +1,52 @@
+body {
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.page {
+    display: none;
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+.active {
+    display: block;
+}
+
+h1 {
+    color: navy;
+    text-align: center;
+}
+
+h2 {
+    color: navy;
+}
+
+.card {
+    background-color: white;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid gray;
+}
+
+img {
+    width: 130px;
+    height: 130px;
+}
+
+button {
+    background-color: white;
+    color: black;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid gray;
+    cursor: pointer;
+}
